@@ -1,0 +1,13 @@
+# Opening the designer
+To edit the gui components you need the Qt Designer application. This application is installed with the pyqt5_tools package. 
+
+You can locate designer.exe in the folder where you installed your packages using SIP. For example:
+* PycharmProjects\LabelingApp\venv\Scripts\designer.exe
+* PycharmProjects\LabelingApp\venv\Lib\site-packages\pyqt5_tools\Qt\bin\designer.exe
+
+# Editing the components
+
+
+
+# Saving the gui files
+
