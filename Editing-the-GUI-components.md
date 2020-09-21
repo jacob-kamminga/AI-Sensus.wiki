@@ -9,7 +9,7 @@ You can locate designer.exe in the folder where you installed your packages usin
 
 
 
-# Gnerating the gui files
+# Generating python code from gui files
 
 To generate the python code from the .UI files, use the pyuic5 program as follows: 
 pyuic5 -x filename.ui -o filename.py
