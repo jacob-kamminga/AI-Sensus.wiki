@@ -14,3 +14,5 @@ You can locate designer.exe in the folder where you installed your packages usin
 To generate the python code from the .UI files, use the pyuic5 program as follows: 
 pyuic5 -x filename.ui -o filename.py
 
+An error may be generated due to following line of code in generated .py file 'self.verticalLayout.addWidget(self.mediaPlayer)'. The workaround for now is to outcomment this line.
+
