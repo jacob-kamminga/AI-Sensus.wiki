@@ -5,11 +5,10 @@ You can locate designer.exe in the folder where you installed your packages usin
 * PycharmProjects\LabelingApp\venv\Scripts\designer.exe
 * PycharmProjects\LabelingApp\venv\Lib\site-packages\pyqt5_tools\Qt\bin\designer.exe
 
-# Editing the components
+# Editing the dialogs
+The dialogs are stored in LabelingApp/gui/designer
 
-
-
-# Generating python code from gui files
+# Generating python code from gui .UI files
 
 To generate the python code from the .UI files, use the pyuic5 program as follows: 
 pyuic5 -x filename.ui -o filename.py
