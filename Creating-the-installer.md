@@ -1,7 +1,7 @@
 # Creating the .exe file
-In the root project folder, run the following command in the console:
-
-`pyinstaller main.spec`
+In the root project folder, run the following commands in the console:
+1. `pyinstaller main.py`
+2. `pyinstaller main.spec`
 
 This will create the .exe and related distributables for running the Python program. The resulting files can be found in the `dist` folder.
 
