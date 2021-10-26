@@ -3,7 +3,7 @@ In the root project folder, run the following commands in the console:
 1. `pyinstaller main.py`
 2. `pyinstaller main.spec`
 
-This will create the .exe and related distributables for running the Python program. The resulting files can be found in the `dist` folder.
+This will create the `.exe` and related distributables for running the Python program. The resulting files can be found in the `dist` folder. To run the program, execute the `dist\main\main.exe`.
 
 # Creating the installer
 1. In Inno Setup Compiler, open `LabelingApp.iss`.
