@@ -1,9 +1,20 @@
+
+***
+
+> This installation page is made for **Windows 10** only.
 # Installation
-1. Clone this repository
-2. The project was developed with ... python interpreter
-3. Use requirements.txt with SIP to install missing python packages 
+1. Clone this repository from GitHub.  
+_If you don't know how or run into issues, visit [this](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) method_
+2. The project was developed with [Python 3.8](https://www.python.org/downloads/release/python-380/) interpreter.
+3. Use requirements.txt with SIP to install missing python packages.  
+_It is recommended to use a Python environment when installing differing versions of the same packages.  
+Run `pip install -r requirements.txt` to install._
+
 
 ## Required software
-Please download and install the following software
+Where error messages occur, please download and install the corresponding software (it is possible some software is already setup correctly):
+* [VS C++ Build Tools](https://code.visualstudio.com/docs/cpp/config-msvc) **todo**
+* [ExifTool](https://exiftool.org/) **todo**
 * [ffmpeg](https://ffmpeg.zeranoe.com/builds/) is required to be able to acquire time information from video files.
-* [LAV filters codec](https://files.1f0.de/lavf/LAVFilters-0.74.1.exe) These filters are needed for 
+* [LAV filters codec](https://files.1f0.de/lavf/LAVFilters-0.74.1.exe) These filters are needed for **todo**
+> Some installations require you to configure `PATH`, the default method can be found [here](https://www.imatest.com/docs/editing-system-environment-variables/#Windows).
