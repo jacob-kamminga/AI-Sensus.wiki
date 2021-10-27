@@ -6,7 +6,7 @@
 1. Clone this repository from GitHub.  
 _If you don't know how or run into issues, visit [this](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) method_
 2. The project was developed with [Python 3.8](https://www.python.org/downloads/release/python-380/) interpreter.
-3. Use requirements.txt with SIP to install missing python packages.  
+3. Use requirements.txt with PIP to install missing python packages.  
 _It is recommended to use a Python environment when installing differing versions of the same packages.  
 Run `pip install -r requirements.txt` to install._
 
