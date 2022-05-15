@@ -13,7 +13,7 @@ Run `pip install -r requirements.txt` to install._
 
 ## Required software
 Where error messages occur, please download and install the corresponding software (it is possible some software is already setup correctly):
-* [VS C++ Build Tools](https://code.visualstudio.com/docs/cpp/config-msvc) **todo**
+* [VS C++ Build Tools](https://visualstudio.microsoft.com/downloads/) **todo**
 * [ExifTool](https://exiftool.org/) Add the ```exiftool.exe``` into the root directory.
 * [ffmpeg](https://ffmpeg.zeranoe.com/builds/) is required to be able to acquire time information from video files.
 * [LAV filters codec](https://files.1f0.de/lavf/LAVFilters-0.74.1.exe) These filters are needed for **todo**
