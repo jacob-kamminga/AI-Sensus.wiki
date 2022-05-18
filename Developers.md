@@ -15,6 +15,5 @@ Run `pip install -r requirements.txt` to install._
 Where error messages occur, please download and install the corresponding software (it is possible some software is already setup correctly):
 * [VS C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) Select ```Desktop & Mobile``` > ```Desktop development with C++```
 * [ExifTool](https://exiftool.org/) Add the ```exiftool.exe``` into the root directory.
-* [ffmpeg](https://ffmpeg.zeranoe.com/builds/) is required to be able to acquire time information from video files.
 * [LAV filters codec](https://files.1f0.de/lavf/LAVFilters-0.74.1.exe) These filters are needed for **todo**
 > Some installations require you to configure `PATH`, the default method can be found [here](https://www.imatest.com/docs/editing-system-environment-variables/#Windows).
